@@ -1,0 +1,97 @@
+*{
+    margin:0;
+    padding:0;
+}
+.heading{
+    text-align:center;
+    color: aliceblue;
+    background-color: chocolate;
+    font-size: 40px;
+    padding:30px;
+    margin-bottom: 25px;
+}
+.heading2{
+    background-color: darkkhaki;
+    width:240px;  
+    margin-top: 20px;
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+.division1{
+    background-color: lightgoldenrodyellow;
+}
+.para1{
+    margin-left:50px;
+    text-align: justify;
+    margin-right: 50px;
+}
+.image1{
+    margin-top:20px;
+    margin-left: 170px;
+    transform:scalex(2);
+}
+li{
+    margin-left: 50px;
+}
+a {
+    display: inline-block;
+    background-color: red;
+    color: white;
+    padding: 10px;
+    margin: 20px;
+    text-decoration:none;
+    border-radius: 50px;
+}
+a:hover{
+    background-color: greenyellow;
+}
+
+
+/* Registration Form */
+.registration{
+    width: 500px;
+    margin: 50px;
+    padding: 30px;
+    background-color: lightblue;
+    border: 5px solid darkorchid;
+    border-radius: 10px;
+    margin-left: 330px;
+}
+.registration .heading{
+    background-color: darkslateblue;
+}
+.registration label{
+    display: inline-block;
+    font-size:18px;
+    font-weight:bold;
+    width: 150px;
+    margin-left: 70px;
+}
+
+.registration input{
+    padding:7px;
+}
+
+.registration select {
+    padding: 8px;
+}
+
+.btn{
+    background-color: rgb(86, 139, 86);
+    color: aliceblue;
+    border: none;
+    margin-left: 170px;
+}
+
+.btn:hover{
+    background-color: darkgreen;
+}
+
+.btn1{
+    background-color: lightcoral;
+    border: none;
+}
+
+.btn1:hover{
+    background-color: red;
+}
